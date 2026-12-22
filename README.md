@@ -62,3 +62,4 @@ Learn the section mixer before you touch the effects. Set the low and high secti
 Gforce String Machine is a product of GForce Software. Windows is a trademark of Microsoft Corporation. All other product names are the property of their respective owners.
 
 <!-- m:562e65d298 -->
+
